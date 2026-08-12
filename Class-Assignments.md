@@ -1,0 +1,1 @@
+Solution of tasks given to students by a teacher to complete the current course.
