@@ -43,13 +43,13 @@ Reflects the Sprint 2 board (`Status` field on the [Project board](https://githu
 
 | UH | Requirement | Status | Sprint | Owner |
 |---|---|---|---|---|
-| UH1: Manage a trip and share location | RF-04, RF-05, RF-19 | Done | Sprint 2 | Unassigned |
-| UH2: View the shuttle's status and location | RF-06, RF-07 | Done | Sprint 2 | Unassigned |
-| UH3: Periodic GPS location updates | RF-06b, NFR-Latency | Done | Sprint 2 | Unassigned |
-| UH5: Manage GPS location permissions | NFR-Permission-denial handling | Done | Sprint 2 | Unassigned |
-| UH8: Cancel a trip | RF-19b | Done | Sprint 2 | Unassigned |
+| UH1: Manage a trip and share location | RF-04, RF-05, RF-19 | Done | Sprint 2 | Juan Diego Muñoz Buitrago |
+| UH2: View the shuttle's status and location | RF-06, RF-07 | Done | Sprint 2 | Julian Peña Ochoa |
+| UH3: Periodic GPS location updates | RF-06b, NFR-Latency | Done | Sprint 2 | Miguel Ángel Colorado Castaño |
+| UH5: Manage GPS location permissions | NFR-Permission-denial handling | Done | Sprint 2 | Samuel Montoya Espinosa |
+| UH8: Cancel a trip | RF-19b | Done | Sprint 2 | Daniel Mauricio Giraldo Moreno |
 | UH4: Retain the last known GPS position | NFR-Availability on GPS interruption | Deferred | Sprint 3 | Unassigned |
 | UH6: View the fixed EAFIT-Metro route | RF-14, RF-18 | Deferred | Sprint 3 | Unassigned |
 | UH7: Know the shuttle's direction | RF-11 | Deferred | Sprint 3 | Unassigned |
 
-> TODO: assign an owner per UH (no assignees set on the corresponding GitHub issues yet).
+Owner = assignee on the corresponding Feature issue (Feature 1/2/3/5/8) on the GitHub Project board.
