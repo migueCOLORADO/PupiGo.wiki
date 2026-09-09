@@ -10,30 +10,30 @@ Source files for these diagrams live on the `Sprint-2` branch of the code repo, 
 
 ![Component Diagram](images/Component-Diagram.png)
 
-### 3) Tabla de descripción por módulo
+### 3) Module description table
 
-| # | Módulo (componente) | Responsabilidad | Depende de | ¿Punto de integración? |
+| # | Module (component) | Responsibility | Depends on | Integration point? |
 |---|---------------------|-----------------|------------|:----------------------:|
-| 1 | **Cliente Web / UI** | Renderiza las vistas (templates Django + Bootstrap), muestra el mapa con la posición del bus y la ruta EAFIT–metro, y captura la interacción del usuario. | Autenticación, Tracking, Notificaciones, Reservas, Panel Admin, API de Mapas | Sí (consume API de mapas en el navegador) |
-| 2 | **Autenticación / Usuarios** | Registro, login/logout, sesiones y control de acceso por rol (usuario / admin). Provee la interfaz `IAuth`. | Capa de Datos | No |
-| 3 | **Tracking en Tiempo Real** | Núcleo del MVP: obtiene la posición del bus, calcula ETA y expone la ubicación actual sobre la ruta. Provee `ITracking`. | Capa de Datos, API de Mapas, Fuente GPS | **Sí** (fuente GPS + geocoding/ETA de mapas) |
-| 4 | **Notificaciones / Incidentes** | Genera alertas de llegada e incidentes en la ruta y las despacha al usuario. Se suscribe a eventos de Tracking. | Capa de Datos, Tracking, Servicio de Notificaciones | **Sí** (push/email externo) |
-| 5 | **Reservas + QR** | (Sprint 3) Gestiona reservas de cupo y genera/valida el código QR de abordaje. | Capa de Datos, Autenticación | No |
-| 6 | **Panel de Administración** | (Sprint 4) Gestión operativa: rutas, horarios, buses y monitoreo. Vista consolidada de tracking y reservas. | Capa de Datos, Autenticación, Tracking, Reservas | No |
-| 7 | **Capa de Datos / ORM** | Abstrae la persistencia vía Django ORM; mapea modelos a tablas y centraliza el acceso a datos. Provee `IPersistencia`. | PostgreSQL | No |
-| 8 | **PostgreSQL** | Almacenamiento relacional de usuarios, buses, rutas, posiciones, reservas y notificaciones. | — | No |
-| 9 | **API de Mapas / Geolocalización** | Servicio externo de mapas: tiles, trazado de ruta, geocoding y estimación de tiempos. | — (externo) | **Sí — integración** |
-| 10 | **Fuente de ubicación del bus / GPS** | Dispositivo GPS a bordo o API de terceros que emite la posición del "Pupi móvil". Alimenta a Tracking. | — (externo) | **Sí — integración** |
-| 11 | **Servicio de Notificaciones** | Proveedor externo de push/email para entregar alertas al usuario final. | — (externo) | **Sí — integración** |
+| 1 | **Web Client / UI** | Renders the views (Django templates + Bootstrap), shows the map with the bus's position and the EAFIT–metro route, and captures user interaction. | Auth, Tracking, Notifications, Reservations, Admin Panel, Maps API | Yes (consumes the Maps API in the browser) |
+| 2 | **Auth / Users** | Registration, login/logout, sessions, and role-based access control (user / admin). Provides the `IAuth` interface. | Data Layer | No |
+| 3 | **Real-Time Tracking** | Core of the MVP: gets the bus's position, computes ETA, and exposes the current location along the route. Provides `ITracking`. | Data Layer, Maps API, GPS Source | **Yes** (GPS source + maps geocoding/ETA) |
+| 4 | **Notifications / Incidents** | Generates arrival and route-incident alerts and dispatches them to the user. Subscribes to Tracking events. | Data Layer, Tracking, Notification Service | **Yes** (external push/email) |
+| 5 | **Reservations + QR** | (Sprint 3) Manages seat reservations and generates/validates the boarding QR code. | Data Layer, Auth | No |
+| 6 | **Admin Panel** | (Sprint 4) Operational management: routes, schedules, buses, and monitoring. Consolidated view of tracking and reservations. | Data Layer, Auth, Tracking, Reservations | No |
+| 7 | **Data Layer / ORM** | Abstracts persistence via the Django ORM; maps models to tables and centralizes data access. Provides `IPersistencia`. | PostgreSQL | No |
+| 8 | **PostgreSQL** | Relational storage for users, buses, routes, positions, reservations, and notifications. | — | No |
+| 9 | **Maps API / Geolocation** | External maps service: tiles, route drawing, geocoding, and time estimation. | — (external) | **Yes — integration** |
+| 10 | **Bus location source / GPS** | Onboard GPS device or third-party API emitting the "Pupi móvil"'s position. Feeds Tracking. | — (external) | **Yes — integration** |
+| 11 | **Notification Service** | External push/email provider for delivering alerts to the end user. | — (external) | **Yes — integration** |
 
-### Notas para la sustentación
+### Notes
 
-- **Aspecto de integración:** los tres componentes externos son fronteras del sistema. La app Django **no genera** posición ni mapas: los consume.
-- **Notación UML aplicada:** estereotipo `«component»` en cada módulo, `«external»` para integraciones, dependencias como flechas punteadas `«use»`, interfaces provistas con lollipop (`IAuth`, `IPersistencia`), y frontera de subsistema punteada.
-- **Trazabilidad con el roadmap:** Tracking (Sprint 1), Notificaciones (Sprint 2), Reservas+QR (Sprint 3), Panel Admin (Sprint 4).
+- **Integration aspect:** the three external components are system boundaries. The Django app **does not generate** position or maps data: it consumes it.
+- **UML notation applied:** `«component»` stereotype on each module, `«external»` for integrations, dashed arrows as `«use»` dependencies, provided interfaces shown as lollipops (`IAuth`, `IPersistencia`), and a dashed subsystem boundary.
+- **Roadmap traceability:** Tracking (Sprint 1), Notifications (Sprint 2), Reservations+QR (Sprint 3), Admin Panel (Sprint 4).
 
 ## 1.3 Data Model
 
 ![Data Model](images/Data-Model.png)
 
-Modelo relacional (RDS) del dominio: usuarios, buses, rutas, paradas, viajes y posiciones en tiempo real.
+Relational model (RDS) of the domain: users, buses, routes, stops, trips, and real-time positions.

@@ -35,15 +35,7 @@ Proyecto Integrador 1 – EAFIT University
 
 This wiki contains the documentation associated with the design and development of the PupiGo project.
 
-## Weekly Meeting Log
-
-> TODO: fill in with the team's real weekly meetings (Sprint 2). Placeholder structure below — replace each entry with what was actually discussed.
-
-### Week N — YYYY-MM-DD
-
-* **Did last week:** _TODO_
-* **Doing next:** _TODO_
-* **Blockers:** _TODO_
+Weekly meetings are logged on the [Home](Home) page.
 
 ## Requirements Status
 
@@ -51,13 +43,13 @@ Reflects the Sprint 2 board (`Status` field on the [Project board](https://githu
 
 | UH | Requirement | Status | Sprint | Owner |
 |---|---|---|---|---|
-| UH1: Gestionar recorrido y compartir ubicación | RF-04, RF-05, RF-19 | Done | Sprint 2 | Unassigned |
-| UH2: Visualizar estado y ubicación del colectivo | RF-06, RF-07 | Done | Sprint 2 | Unassigned |
-| UH3: Actualización periódica de ubicación GPS | RF-06b, NFR-Latencia | Done | Sprint 2 | Unassigned |
-| UH5: Gestionar permisos de ubicación GPS | NFR-Manejo de rechazo de permiso | Done | Sprint 2 | Unassigned |
-| UH8: Cancelar un recorrido | RF-19b | Done | Sprint 2 | Unassigned |
-| UH4: Conservar última posición GPS conocida | NFR-Disponibilidad ante interrupción GPS | Deferred | Sprint 3 | Unassigned |
-| UH6: Visualizar ruta fija EAFIT-Metro | RF-14, RF-18 | Deferred | Sprint 3 | Unassigned |
-| UH7: Conocer dirección del colectivo | RF-11 | Deferred | Sprint 3 | Unassigned |
+| UH1: Manage a trip and share location | RF-04, RF-05, RF-19 | Done | Sprint 2 | Unassigned |
+| UH2: View the shuttle's status and location | RF-06, RF-07 | Done | Sprint 2 | Unassigned |
+| UH3: Periodic GPS location updates | RF-06b, NFR-Latency | Done | Sprint 2 | Unassigned |
+| UH5: Manage GPS location permissions | NFR-Permission-denial handling | Done | Sprint 2 | Unassigned |
+| UH8: Cancel a trip | RF-19b | Done | Sprint 2 | Unassigned |
+| UH4: Retain the last known GPS position | NFR-Availability on GPS interruption | Deferred | Sprint 3 | Unassigned |
+| UH6: View the fixed EAFIT-Metro route | RF-14, RF-18 | Deferred | Sprint 3 | Unassigned |
+| UH7: Know the shuttle's direction | RF-11 | Deferred | Sprint 3 | Unassigned |
 
 > TODO: assign an owner per UH (no assignees set on the corresponding GitHub issues yet).

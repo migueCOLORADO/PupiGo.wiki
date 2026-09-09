@@ -38,6 +38,6 @@ _What isn't working and the team should stop doing._
 
 *
 
-<!-- Ej. dejar de hacer: posponer la organización de ramas del repo hasta el final del sprint.
-     (Ejemplo ilustrativo únicamente, basado en lo ocurrido con la reorganización de Sprint-2/main
-     en esta entrega — no es una respuesta real del equipo. El equipo debe decidir las suyas.) -->
+<!-- E.g. stop doing: postponing repo branch organization until the end of the sprint.
+     (Illustrative example only, based on what happened with the Sprint-2/main reorganization
+     in this delivery — not a real answer from the team. The team must decide their own.) -->
