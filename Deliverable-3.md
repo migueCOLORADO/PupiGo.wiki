@@ -20,5 +20,10 @@
   * [4.12. Test Execution Results (Minimum Two Users)](4.-Usability-and-UX-Acceptance-Test#412-test-execution-results-minimum-two-users)
   * [4.13. Results Analysis](4.-Usability-and-UX-Acceptance-Test#413-results-analysis)
   * [4.14. Conclusions and Improvement Opportunities](4.-Usability-and-UX-Acceptance-Test#414-conclusions-and-improvement-opportunities)
+* [[5. Project Management|5.-Project-Management-D3]]
+  * [5.1. Backlog](5.-Project-Management-D3#51-backlog)
+  * [5.2. Weekly Meetings](5.-Project-Management-D3#52-weekly-meetings)
+  * [5.3. Retrospective](5.-Project-Management-D3#53-retrospective)
+* [[6. Sprint Review|6.-Sprint-Review-D3]]
 
-Sections 3 (Repository, issue #162), 5 (Project Management) and 6 (Sprint Review) are not covered on this page yet.
+Section 3 (Repository, issue #162) is not covered on this page yet.
