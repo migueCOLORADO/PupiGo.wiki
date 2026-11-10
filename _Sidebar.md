@@ -30,4 +30,7 @@
   * [5.3. Retrospective](5.-Project-Management-D3#53-retrospective)
 * [[6. Sprint Review|6.-Sprint-Review-D3]]
 
+**[[Deliverable 4]]**
+* [[PupiGo Version 2|Version-2]]
+
 **[Project Overview](Project-Overview)**

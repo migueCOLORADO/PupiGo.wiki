@@ -21,9 +21,13 @@ The Minimum Viable Product (MVP) covers a single fixed route (EAFIT - Metro).
 * Brand identity: logo, slogan, color palette, error messages with recovery and help on trip states (UH9).
 * AI assistant for questions about the shuttle, `POST /api/assistant/`, with an automatic answer when the AI is not available (UH10).
 
+### Implemented after the MVP
+
+* User authentication (Feature 12, #129): token-based login with roles defined by groups. Only the driver signs in; students follow the shuttle without an account.
+* Version 2 (Features 16 to 20: #218, #225, #233, #240, #247): Somos Pupi landing page, role selection and driver access, mobile view with an always visible map, location permission and PupiGo Assistant, and a bounded map with a geolocation API. See [[PupiGo Version 2|Version-2]].
+
 ### Planned (not yet implemented)
 
-* User authentication (Feature 12, #129). The MVP has no login: the API allows any user.
 * Trip history (UH15, #147).
 * Notifications and incident reports, seat reservations with QR validation and an administration panel (roadmap in the repository README).
 * Cloud deployment: for now the MVP runs locally; the hosting provider has not been chosen yet.
